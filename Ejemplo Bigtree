@@ -1,0 +1,21 @@
+from bigtree import Node, print_tree
+
+universidad = Node("Universidad")
+
+fac_ing = Node("Facultad de Ingeniería", parent=universidad)
+fac_ciencias = Node("Facultad de Ciencias", parent=universidad)
+fac_artes = Node("Facultad de Artes", parent=universidad)
+
+Node("Ingeniería de Sistemas", parent=fac_ing)
+Node("Ingeniería Civil", parent=fac_ing)
+Node("Ingeniería Electrónica", parent=fac_ing)
+
+Node("Matemáticas", parent=fac_ciencias)
+Node("Biología", parent=fac_ciencias)
+Node("Física", parent=fac_ciencias)
+
+Node("Música", parent=fac_artes)
+Node("Artes Plásticas", parent=fac_artes)
+
+print("Estructura jerárquica de la universidad:\n")
+print_tree(universidad)
